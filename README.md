@@ -8,6 +8,10 @@ audit it. Fenryss runs the automated pass, then walks the tree itself, and hands
 a bounded report — verdict, findings, `CHECKED OK`, and a numbered `FIX` block the
 builder can execute without re-reading the audit.
 
+<p align="center">
+  <img src="assets/fenryss-banner.jpg" alt="Fenryss - Read-only Design Auditor" width="100%">
+</p>
+
 | File | Goes to | What it is |
 |---|---|---|
 | `skills/fenryss/SKILL.md` | `<config>/skills/fenryss/SKILL.md` | The skill: severity ladder, verdict gate, workflow, DoD |
@@ -15,10 +19,6 @@ builder can execute without re-reading the audit.
 | `skills/fenryss/references/handoff.md` | `…/references/handoff.md` | Report format, severity mapping, the handoff block |
 | `skills/fenryss/references/game-mode.md` | `…/references/game-mode.md` | Game surfaces: contested vs live findings, the GAPS list |
 | `agents/inglis.md` | `<config>/agents/inglis.md` | The read-only auditor agent profile |
-
-<p align="center">
-  <img src="assets/fenryss-banner.jpg" alt="Fenryss - Read-only Design Auditor" width="100%">
-</p>
 
 ## Install
 
