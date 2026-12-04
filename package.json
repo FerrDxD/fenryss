@@ -36,6 +36,7 @@
     ".codex-plugin",
     ".agents",
     "plugin.json",
+    "assets",
     "README.md",
     "CONTRIBUTING.md",
     "LICENSE"

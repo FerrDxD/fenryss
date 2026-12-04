@@ -16,6 +16,10 @@ builder can execute without re-reading the audit.
 | `skills/fenryss/references/game-mode.md` | `…/references/game-mode.md` | Game surfaces: contested vs live findings, the GAPS list |
 | `agents/inglis.md` | `<config>/agents/inglis.md` | The read-only auditor agent profile |
 
+<p align="center">
+  <img src="assets/fenryss-banner.jpg" alt="Fenryss - Read-only Design Auditor" width="100%">
+</p>
+
 ## Install
 
 ### Any agent — the skill
