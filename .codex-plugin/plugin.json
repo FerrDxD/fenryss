@@ -1,0 +1,29 @@
+{
+  "name": "fenryss",
+  "version": "1.0.0",
+  "description": "Read-only FigCraft auditor: judges a design without fixing it, and returns a severity-ranked findings list plus a numbered FIX block.",
+  "author": {
+    "name": "Maulana Ferdi",
+    "url": "https://github.com/FerrDxD"
+  },
+  "homepage": "https://github.com/FerrDxD/fenryss",
+  "repository": "https://github.com/FerrDxD/fenryss",
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "fenryss",
+    "shortDescription": "Atomic-design build system for FigCraft.",
+    "longDescription": "Read-only FigCraft auditor: judges a design without fixing it, and returns a severity-ranked findings list plus a numbered FIX block.",
+    "developerName": "Maulana Ferdi",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Build this screen in FigCraft following fenryss",
+      "Audit this FigCraft page and fix the findings"
+    ]
+  }
+}

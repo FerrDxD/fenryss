@@ -1,0 +1,24 @@
+{
+  "name": "fenryss",
+  "version": "1.0.0",
+  "description": "Read-only FigCraft auditor: judges a design without fixing it, and returns a severity-ranked findings list plus a numbered FIX block.",
+  "author": {
+    "name": "Maulana Ferdi",
+    "url": "https://github.com/FerrDxD"
+  },
+  "homepage": "https://github.com/FerrDxD/fenryss",
+  "repository": "https://github.com/FerrDxD/fenryss",
+  "license": "Apache-2.0",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "figcraft",
+    "design-system",
+    "atomic-design",
+    "ui"
+  ],
+  "skills": "./skills",
+  "agents": [
+    "./agents/inglis.md"
+  ]
+}

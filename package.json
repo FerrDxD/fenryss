@@ -1,0 +1,53 @@
+{
+  "name": "fenryss",
+  "version": "1.0.0",
+  "description": "fenryss - a read-only FigCraft auditor: judges a design without fixing it, returns a severity-ranked findings list plus a numbered FIX block, and on game surfaces separates director-locked decisions from live findings. Ships with the Inglis auditor agent.",
+  "keywords": [
+    "agent-skills",
+    "skills",
+    "claude-code",
+    "opencode",
+    "cursor",
+    "codex",
+    "gemini",
+    "figcraft",
+    "design-review",
+    "audit",
+    "read-only"
+  ],
+  "license": "Apache-2.0",
+  "author": "Maulana Ferdi",
+  "homepage": "https://github.com/FerrDxD/fenryss",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FerrDxD/fenryss.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FerrDxD/fenryss/issues"
+  },
+  "bin": {
+    "fenryss-install": "bin/install.js"
+  },
+  "files": [
+    "bin/install.js",
+    "skills",
+    "agents",
+    ".claude-plugin",
+    ".codex-plugin",
+    ".agents",
+    "plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "install:local": "node bin/install.js",
+    "install:agent": "node bin/install.js --agent-only",
+    "verify": "node bin/install.js --verify",
+    "uninstall": "node bin/install.js --uninstall",
+    "dry": "node bin/install.js --dry-run",
+    "test": "node bin/install.js --dry-run --dest ./.smoke"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "fenryss",
+  "description": "Read-only FigCraft auditor — findings ladder, verdict gate, and a numbered FIX block the builder can execute.",
+  "owner": {
+    "name": "Maulana Ferdi",
+    "url": "https://github.com/FerrDxD"
+  },
+  "plugins": [
+    {
+      "name": "fenryss",
+      "version": "1.0.0",
+      "source": {
+        "source": "github",
+        "repo": "FerrDxD/fenryss"
+      },
+      "description": "Read-only FigCraft auditor: judges a design without fixing it, and returns a severity-ranked findings list plus a numbered FIX block.",
+      "homepage": "https://github.com/FerrDxD/fenryss",
+      "license": "Apache-2.0",
+      "keywords": [
+        "skills",
+        "agent-skills",
+        "figcraft",
+        "design-system",
+        "atomic-design",
+        "ui"
+      ]
+    }
+  ]
+}

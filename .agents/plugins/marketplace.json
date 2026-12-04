@@ -1,0 +1,22 @@
+{
+  "name": "fenryss",
+  "interface": {
+    "displayName": "fenryss"
+  },
+  "plugins": [
+    {
+      "name": "fenryss",
+      "version": "1.0.0",
+      "description": "Read-only FigCraft auditor: judges a design without fixing it, and returns a severity-ranked findings list plus a numbered FIX block.",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
